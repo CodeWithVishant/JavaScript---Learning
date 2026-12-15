@@ -21,5 +21,7 @@ console.log("First Email before changing:",accountEmail)
 accountEmail = "Shivani123@gmail.com"
 console.log("New Email after changing:",accountEmail)
 
+const accountName = "Vishant"
+
 // Print the output in a Tabular Form using the console.table and with square brackets.
-console.table([ accountId, accountEmail, accountPassword, accountState, accountCountry])
+console.table([ accountId, accountEmail, accountPassword, accountState, accountCountry, accountName])
